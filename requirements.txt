@@ -13,6 +13,11 @@ chumpy
 # numpy must be pinned to avoid 'chumpy' and 'smplx' compatibility errors
 numpy<1.24.0
 
+# --- PIXIE (3D face and body prediction) ---
+# Note: Install from source: git clone https://github.com/YadiraF/PIXIE.git && cd PIXIE && pip install -e .
+# Or install from PyPI if available:
+# pixie-face  # Check official repo for latest installation method
+
 # --- Geometry & Mesh Handling ---
 trimesh
 scipy

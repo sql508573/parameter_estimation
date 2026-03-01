@@ -3,20 +3,17 @@ import numpy as np
 import os
 import sys
 
-# --- 1. Bulletproof Dependency Loader ---
+# --- 1. Simple Dependency Loader ---
 def initialize_libraries():
     try:
         import mediapipe as mp
         from ultralytics import YOLO
         return mp, YOLO
-    except ImportError:
-        print("[!] Missing dependencies. Attempting to fix...")
-        import subprocess
-        # Force install the most stable legacy-compatible version for your pipeline
-        subprocess.check_call([sys.executable, "-m", "pip", "install", "mediapipe==0.10.14", "ultralytics", "opencv-python"])
-        import mediapipe as mp
-        from ultralytics import YOLO
-        return mp, YOLO
+    except ImportError as e:
+        raise ImportError(
+            f"Required package not found: {e}\n"
+            "Please install: pip install mediapipe ultralytics opencv-python"
+        )
 
 mp, YOLO = initialize_libraries()
 

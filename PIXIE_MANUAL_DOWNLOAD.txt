@@ -1,0 +1,58 @@
+PIXIE MODEL DOWNLOAD - MANUAL INSTRUCTIONS
+============================================================
+
+Since automated download has authentication issues, here's the easiest way:
+
+STEP 1: Open Your Browser
+------------------------------------------------------------
+Go to: https://pixie.is.tue.mpg.de/
+
+STEP 2: Login 
+------------------------------------------------------------
+- Click "Login" (top right)
+- Use your credentials:
+  Username: sql508573@gmail.com
+  Password: sql*S*5085
+
+STEP 3: Download PIXIE Model
+------------------------------------------------------------
+Once logged in, look for the downloads section and download:
+  - pixie_model.tar (~500 MB)
+
+Alternative: If there's a direct download link on the page, click it.
+
+STEP 4: Save to Correct Location
+------------------------------------------------------------
+After download completes:
+  1. The file will be in: C:\Users\<YourName>\Downloads\pixie_model.tar
+  
+  2. Move it to the project folder:
+     PIXIE/data/pixie_model.tar
+     
+  That is:
+  C:\Users\Mohamed Jasim J\Desktop\project\single_image_to_armature_3D_model\PIXIE\data\pixie_model.tar
+
+STEP 5: Verify
+------------------------------------------------------------
+Run: python check_requirements.py
+
+You should see:
+  ✓ PIXIE Model Weights    [size] MB
+
+Then the pipeline is ready!
+
+TROUBLESHOOTING
+------------------------------------------------------------
+
+Q: The download button isn't visible?
+A: Login might have failed. Try:
+   - Clear browser cache
+   - Try different browser
+   - Reset password at: https://pixie.is.tue.mpg.de/
+
+Q: Download is very slow?
+A: This is normal for a 500MB file. Give it 10-15 minutes.
+   Don't close/interrupt the download.
+
+Q: File keeps re-authenticating?
+A: Browser cache issue - clear cookies and try again.
